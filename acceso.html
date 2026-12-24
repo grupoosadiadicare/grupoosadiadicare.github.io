@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acceso · Grupo Osadía Dicare</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Grupo Osadía Dicare">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="fondo" aria-hidden="true"></div>
+<main class="login panel">
+  <img src="logo.png" alt="Logo Grupo Osadía Dicare">
+  <h1 id="titulo">Acceso</h1>
+  <form id="form">
+    <label>Correo<input type="email" id="correo" autocomplete="username" required></label>
+    <label>Contraseña<input type="password" id="clave" autocomplete="current-password" required></label>
+    <button class="boton">Ingresar</button>
+    <p id="error" class="error" role="alert"></p>
+  </form>
+  <a href="./">Volver al inicio</a>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="comun.js"></script>
+<script src="acceso.js"></script>
+</body>
+</html>
