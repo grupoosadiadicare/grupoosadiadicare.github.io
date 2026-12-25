@@ -44,7 +44,7 @@ function fila(i) {
   const marca = (ok, si, no) => el('span', { className: 'marca-estado ' + (ok ? 'si' : 'no'), textContent: ok ? si : no });
   return el('article', { className: 'ficha' },
     el('h3', { textContent: i.nombre_completo }),
-    el('p', { textContent: `Documento: ${i.numero_documento}  ·  Contacto: ${i.numero_contacto}` }),
+    el('p', { textContent: `Documento: ${i.numero_documento}  ·  Edad: ${i.edad ?? 'sin registrar'}  ·  Contacto: ${i.numero_contacto}` }),
     el('p', {}, marca(i.tiene_seguro, 'Sí tiene seguro', 'No tiene seguro'), marca(i.pago_completo, 'Pago completo', 'Pago pendiente')),
     i.observaciones ? el('p', { textContent: 'Observaciones: ' + i.observaciones }) : null,
     el('div', {},
@@ -55,7 +55,7 @@ function fila(i) {
 function editar(i) {
   editando = i.id;
   const f = $('#f-int').elements;
-  for (const c of ['nombre_completo', 'numero_contacto', 'numero_documento', 'observaciones']) f[c].value = i[c];
+  for (const c of ['nombre_completo', 'numero_contacto', 'numero_documento', 'edad', 'observaciones']) f[c].value = i[c];
   f.tiene_seguro.value = i.tiene_seguro ? 'si' : 'no';
   f.pago_completo.value = i.pago_completo ? 'si' : 'no';
   $('#titulo-form').textContent = 'Editar integrante'; $('#cancelar').hidden = false;
@@ -73,6 +73,7 @@ $('#f-int').onsubmit = async e => {
   for (const k in d) d[k] = d[k].trim();
   d.tiene_seguro = d.tiene_seguro === 'si';
   d.pago_completo = d.pago_completo === 'si';
+  d.edad = Number(d.edad);
   d.actualizado_en = new Date().toISOString();
   const boton = e.submitter; boton.disabled = true;
   const t = sb.from('integrantes');
