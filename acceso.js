@@ -1,5 +1,5 @@
 const tipo = new URLSearchParams(location.search).get('tipo') === 'director' ? 'director' : 'admin';
-$('#titulo').textContent = tipo === 'director' ? 'Acceso Directores' : 'Acceso Administradores';
+$('#titulo').textContent = tipo === 'director' ? 'Acceso Directores' : 'Acceso Coordinadores';
 $('#form').addEventListener('submit', async e => {
   e.preventDefault();
   const error = $('#error'), boton = $('#form button');
