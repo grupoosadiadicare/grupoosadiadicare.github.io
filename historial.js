@@ -29,7 +29,7 @@
     if (!data.length) return lista.replaceChildren(el('p', { textContent: 'Todavía no hay registros.' }));
     lista.replaceChildren(...data.map(h => el('article', { className: 'ficha' },
       el('h3', { textContent: h.accion }),
-      el('p', { textContent: `${h.usuario} · ${h.rol === 'director' ? 'Director' : 'Administrador'} · ${new Date(h.fecha).toLocaleString('es-CO')}` }),
+      el('p', { textContent: `${h.usuario} · ${h.rol === 'director' ? 'Director' : 'Coordinador'} · ${new Date(h.fecha).toLocaleString('es-CO')}` }),
       h.detalle ? el('p', { textContent: h.detalle }) : null)));
   };
 })();
