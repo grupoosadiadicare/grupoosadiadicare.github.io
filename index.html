@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grupo Osadía Dicare</title>
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:title" content="Grupo Osadía Dicare">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div class="fondo" aria-hidden="true"></div>
+<header class="barra"><a class="marca" href="./"><img src="logo.png" alt="">Grupo Osadía Dicare</a></header>
+<main class="ancho">
+  <h1 class="oculto">Grupo Osadía Dicare</h1>
+  <div class="hueco" aria-hidden="true"></div>
+  <p id="aviso" class="aviso" hidden></p>
+  <div class="columnas">
+    <section class="panel"><h2>Anuncios</h2><div id="anuncios" class="lista"><p class="vacio">Aún no hay anuncios.</p></div></section>
+    <section class="panel"><h2>Novedades</h2><div id="novedades" class="lista"><p class="vacio">Aún no hay novedades.</p></div></section>
+  </div>
+  <nav class="accesos panel" aria-label="Punto de acceso">
+    <h2>Punto de acceso</h2>
+    <a class="boton" href="acceso.html?tipo=director">Directores</a>
+    <a class="boton claro" href="acceso.html?tipo=admin">Administradores</a>
+  </nav>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="config.js"></script>
+<script src="comun.js"></script>
+<script src="inicio.js"></script>
+</body>
+</html>
