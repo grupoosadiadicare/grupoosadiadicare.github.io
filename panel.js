@@ -7,7 +7,7 @@ const aviso = (id, texto, malo) => { $(id).textContent = texto; $(id).className 
   const perfil = listo && await miRol();
   if (!perfil) return location.replace('./');
   rol = perfil.rol;
-  $('#quien').textContent = (perfil.nombre ? perfil.nombre + ' · ' : '') + (rol === 'director' ? 'Director' : 'Administrador');
+  $('#quien').textContent = (perfil.nombre ? perfil.nombre + ' · ' : '') + (rol === 'director' ? 'Director' : 'Coordinador');
   $('#app').hidden = false;
   await Promise.all([cargarIntegrantes(), cargarPubs()]);
 })();
