@@ -5,8 +5,7 @@ body{margin:0;background:var(--papel);color:var(--noche);font:16px/1.5 system-ui
 h1,h2,h3{line-height:1.2;margin:0 0 .5rem}
 h2{font-size:1.25rem;text-transform:uppercase;letter-spacing:.08em;border-bottom:3px solid var(--arena);padding-bottom:.4rem}
 .oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.fondo{position:fixed;inset:0;z-index:-1;background:#fff url(logo-girando.webp) center 45%/min(92vw,760px) no-repeat}
-@media (prefers-reduced-motion:reduce){.fondo{background-image:url(logo-fijo.png)}}
+.fondo{position:fixed;inset:0;z-index:-1;background:#fff url(logo.png) center 45%/min(92vw,640px) no-repeat}
 .barra{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;padding:.6rem 1.2rem;background:var(--noche);color:#fff}
 .marca{display:flex;align-items:center;gap:.6rem;color:#fff;text-decoration:none;font-weight:700;margin-right:auto}
 .marca img{width:38px;height:38px;border-radius:50%}
